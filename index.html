@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Salle Class by HJM</title>
-<meta name="description" content="Cours interactifs et jeux éducatifs créés par HJM : SQL, comptabilité bancaire, économétrie, prompt engineering, culture akan et Loup-Garou, réunis en un seul lieu.">
+<title>APP-X by HJM</title>
+<meta name="description" content="Tous les projets en ligne de HJM : cours interactifs, jeux, applications et sites, réunis en un seul lieu.">
 <meta name="theme-color" content="#12100d">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312100d'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23c4ae7f' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -94,7 +94,7 @@ h1 em { font-style: italic; }
 .globe-on { cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 .globe-on.dragging { cursor: grabbing; }
 .globe-on ol { position: absolute; inset: 0; pointer-events: none; }
-.globe-on li { position: absolute; left: 0; top: 0; width: clamp(138px, 34%, 270px); will-change: transform, opacity; pointer-events: auto; }
+.globe-on li { position: absolute; left: 0; top: 0; width: clamp(120px, 28%, 240px); will-change: transform, opacity; pointer-events: auto; }
 .globe-on li a { padding: 6px 4px; cursor: pointer; text-shadow: 0 0 5px var(--ivory), 0 0 5px var(--ivory), 0 0 10px var(--ivory), 0 0 16px var(--ivory); }
 .globe-on.dragging li a { cursor: grabbing; }
 
@@ -201,12 +201,12 @@ h2 { font: 400 clamp(38px, 4.3vw, 62px)/1.04 var(--display); margin: 16px 0 22px
 <header class="opening">
   <div class="masthead label">
     <span>Maison HJM</span>
-    <span class="optional">Cours et jeux éducatifs</span>
+    <span class="optional">Cours, jeux, applications et sites</span>
     <a href="https://github.com/h3joseph" target="_blank" rel="noopener">GitHub</a>
   </div>
   <div class="opening-title">
     <span class="label">La collection</span>
-    <h1>Salle <em>Class</em></h1>
+    <h1>APP-<em>X</em></h1>
     <p class="signature">by HJM</p>
   </div>
   <a class="descend label" href="#sommaire">Entrer</a>
@@ -215,7 +215,7 @@ h2 { font: 400 clamp(38px, 4.3vw, 62px)/1.04 var(--display); margin: 16px 0 22px
 <main>
   <nav class="index" id="sommaire" aria-label="Sommaire de la collection">
     <p class="label index-title">Sommaire</p>
-    <p class="index-hint" hidden>Faites tourner le globe, puis choisissez une création.</p>
+    <p class="index-hint" hidden>Faites tourner le globe, puis choisissez un projet.</p>
     <div class="globe-stage">
       <canvas aria-hidden="true"></canvas>
       <ol>
@@ -225,6 +225,9 @@ h2 { font: 400 clamp(38px, 4.3vw, 62px)/1.04 var(--display); margin: 16px 0 22px
         <li><a href="#prompt-quest"><span class="num label">04</span><span class="name">Prompt Quest</span><span class="subject">Prompt engineering</span></a></li>
         <li><a href="#goli"><span class="num label">05</span><span class="name">Goli</span><span class="subject">Culture akan et baoulé</span></a></li>
         <li><a href="#loup-garou"><span class="num label">06</span><span class="name">Loup-Garou</span><span class="subject">Jeu de soirée</span></a></li>
+        <li><a href="#spotjob"><span class="num label">07</span><span class="name">SpotJob</span><span class="subject">Recherche d’emploi</span></a></li>
+        <li><a href="#lex-personae"><span class="num label">08</span><span class="name">Lex Personae</span><span class="subject">Conformité IA Act et RGPD</span></a></li>
+        <li><a href="#leadership-journey"><span class="num label">09</span><span class="name">Leadership Journey</span><span class="subject">Rodin et Orsay</span></a></li>
       </ol>
     </div>
   </nav>
@@ -345,11 +348,80 @@ h2 { font: 400 clamp(38px, 4.3vw, 62px)/1.04 var(--display); margin: 16px 0 22px
       </article>
     </div>
   </section>
+
+  <section class="chapter" aria-labelledby="titre-applis">
+    <div class="chapter-head">
+      <span class="label" id="titre-applis">III. Les applications</span>
+      <p>Des outils pour chercher, vérifier, gagner du temps.</p>
+    </div>
+
+    <article class="work" id="spotjob">
+      <a class="plate plate-frame reveal" href="https://spot-job-phi.vercel.app" target="_blank" rel="noopener" aria-label="Ouvrir SpotJob">
+        <img src="images/spotjob.jpg" width="1280" height="800" alt="Écran d’accueil de SpotJob&nbsp;: arrête de scroller LinkedIn. Boom. Ton job." loading="lazy">
+      </a>
+      <div class="about reveal">
+        <span class="label">N° 07, Recherche d’emploi</span>
+        <h2>SpotJob</h2>
+        <p>Arrête de scroller LinkedIn. SpotJob va chercher les offres sur les sites de recrutement et les rassemble dans une seule appli, pour ne garder que celles qui te correspondent.</p>
+        <dl class="details">
+          <div><dt>Principe</dt><dd>Collecte automatique des offres d’emploi</dd></div>
+          <div><dt>Format</dt><dd>Application web pensée pour le téléphone</dd></div>
+          <div><dt>Accès</dt><dd>En ligne, avec un compte</dd></div>
+        </dl>
+        <a class="enter label" href="https://spot-job-phi.vercel.app" target="_blank" rel="noopener">Ouvrir l’appli <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="work flip" id="lex-personae">
+      <a class="plate plate-frame reveal" href="https://lex-personae.onrender.com" target="_blank" rel="noopener" aria-label="Ouvrir Lex Personae">
+        <img src="images/lex-personae.jpg" width="1280" height="800" alt="Interface de Lex Personae&nbsp;: posez une question sur le RGPD ou l’AI Act." loading="lazy">
+      </a>
+      <div class="about reveal">
+        <span class="label">N° 08, Conformité IA Act et RGPD</span>
+        <h2>Lex Personae</h2>
+        <p>Un agent documentaire pour les PME&nbsp;: on lui pose une question sur le RGPD ou l’AI Act, il répond en citant les textes officiels, et dit «&nbsp;je ne sais pas&nbsp;» quand aucune source ne convient.</p>
+        <dl class="details">
+          <div><dt>Corpus</dt><dd>AI Act, RGPD et 18 documents de la CNIL</dd></div>
+          <div><dt>Outils</dt><dd>Vérification de document, 5 savoir-faire réutilisables</dd></div>
+          <div><dt>Moteur</dt><dd>Mistral et RAG, sources cliquables</dd></div>
+        </dl>
+        <a class="enter label" href="https://lex-personae.onrender.com" target="_blank" rel="noopener">Poser une question <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+  </section>
+
+  <section class="dark-room" aria-labelledby="titre-sites">
+    <div class="chapter">
+      <div class="chapter-head">
+        <span class="label" id="titre-sites">IV. Les sites</span>
+        <p>Une page pour raconter un parcours.</p>
+      </div>
+
+
+      <article class="work" id="leadership-journey">
+        <a class="plate plate-frame reveal" href="https://inseec-univers.onrender.com" target="_blank" rel="noopener" aria-label="Ouvrir Leadership Journey">
+          <img src="images/leadership-journey.jpg" width="1280" height="800" alt="Page d’accueil de Leadership Journey&nbsp;: la posture, puis la réinvention." loading="lazy">
+        </a>
+        <div class="about reveal">
+          <span class="label">N° 09, Connaissance de soi, INSEEC</span>
+          <h2>Leadership Journey</h2>
+          <p>Une journée d’exploration au musée Rodin puis au musée d’Orsay, racontée en une seule page. Les œuvres servent de miroir pour réfléchir à soi et au leadership&nbsp;: la posture d’abord, la réinvention ensuite.</p>
+          <dl class="details">
+            <div><dt>Parcours</dt><dd>Musée Rodin, musée d’Orsay, fil rouge</dd></div>
+            <div><dt>Cadre</dt><dd>Univers Connaissance de soi, MSc 1</dd></div>
+          </dl>
+          <a class="enter label" href="https://inseec-univers.onrender.com" target="_blank" rel="noopener">Commencer la visite <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+
+    </div>
+  </section>
 </main>
 
 <footer class="close">
   <div class="colophon label">
-    <span>Salle Class by HJM</span>
+    <span>APP-X by HJM</span>
     <a href="#sommaire">Sommaire</a>
     <a href="https://github.com/h3joseph" target="_blank" rel="noopener">GitHub</a>
   </div>
@@ -381,7 +453,7 @@ h2 { font: 400 clamp(38px, 4.3vw, 62px)/1.04 var(--display); margin: 16px 0 22px
   var RAD = Math.PI / 180, TILT = -20 * RAD, SPEED = 0.15;
   var COS_T = Math.cos(TILT), SIN_T = Math.sin(TILT);
   // Les ecarts de latitude evitent que deux etiquettes visibles se chevauchent.
-  var points = [[38, 20], [-34, 80], [30, 140], [-38, 200], [6, 260], [-14, 320]];
+  var points = [[38, 0], [-32, 40], [14, 80], [-40, 120], [32, 160], [-12, 200], [40, 240], [-34, 280], [10, 320]];
   var ink = '18,16,13', brass = '117,97,47';
   var size = 0, R = 0, rot = 0.5, velocity = 0, target = null, hovering = false, dragging = false, focused = null, visible = true, last = 0, moved = false;
 
