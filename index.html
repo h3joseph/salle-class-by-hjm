@@ -227,7 +227,8 @@ h2 { font: 400 clamp(38px, 4.3vw, 62px)/1.04 var(--display); margin: 16px 0 22px
         <li><a href="#loup-garou"><span class="num label">06</span><span class="name">Loup-Garou</span><span class="subject">Jeu de soirée</span></a></li>
         <li><a href="#spotjob"><span class="num label">07</span><span class="name">SpotJob</span><span class="subject">Recherche d’emploi</span></a></li>
         <li><a href="#lex-personae"><span class="num label">08</span><span class="name">Lex Personae</span><span class="subject">Conformité IA Act et RGPD</span></a></li>
-        <li><a href="#leadership-journey"><span class="num label">09</span><span class="name">Leadership Journey</span><span class="subject">Rodin et Orsay</span></a></li>
+        <li><a href="#solvens"><span class="num label">09</span><span class="name">Solvens</span><span class="subject">Analyse de crédit IA</span></a></li>
+        <li><a href="#leadership-journey"><span class="num label">10</span><span class="name">Leadership Journey</span><span class="subject">Rodin et Orsay</span></a></li>
       </ol>
     </div>
   </nav>
@@ -388,6 +389,22 @@ h2 { font: 400 clamp(38px, 4.3vw, 62px)/1.04 var(--display); margin: 16px 0 22px
         <a class="enter label" href="https://lex-personae.onrender.com" target="_blank" rel="noopener">Poser une question <span class="arrow" aria-hidden="true">↗</span></a>
       </div>
     </article>
+    <article class="work" id="solvens">
+      <a class="plate plate-frame reveal" href="https://solvens-rust.vercel.app" target="_blank" rel="noopener" aria-label="Ouvrir Solvens">
+        <img src="images/solvens.jpg" width="1280" height="800" alt="Écran de connexion de solvEns, comité de crédit IA." loading="lazy">
+      </a>
+      <div class="about reveal">
+        <span class="label">N° 09, Analyse de crédit IA</span>
+        <h2>Solvens</h2>
+        <p>Un comité de crédit assisté par l’IA&nbsp;: à partir d’un simple numéro SIREN, Solvens rassemble les données publiques d’une entreprise, calcule ses ratios, lui attribue un score de A à E et rédige une note vérifiée chiffre par chiffre. L’outil recommande, l’humain décide.</p>
+        <dl class="details">
+          <div><dt>Sources</dt><dd>Identité, annonces légales BODACC, comptes annuels</dd></div>
+          <div><dt>Analyse</dt><dd>Ratios, score de risque, note IA contrôlée, export PDF</dd></div>
+          <div><dt>Accès</dt><dd>En ligne, avec un compte validé</dd></div>
+        </dl>
+        <a class="enter label" href="https://solvens-rust.vercel.app" target="_blank" rel="noopener">Analyser une entreprise <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </article>
   </section>
 
   <section class="dark-room" aria-labelledby="titre-sites">
@@ -403,7 +420,7 @@ h2 { font: 400 clamp(38px, 4.3vw, 62px)/1.04 var(--display); margin: 16px 0 22px
           <img src="images/leadership-journey.jpg" width="1280" height="800" alt="Page d’accueil de Leadership Journey&nbsp;: la posture, puis la réinvention." loading="lazy">
         </a>
         <div class="about reveal">
-          <span class="label">N° 09, Connaissance de soi, INSEEC</span>
+          <span class="label">N° 10, Connaissance de soi, INSEEC</span>
           <h2>Leadership Journey</h2>
           <p>Une journée d’exploration au musée Rodin puis au musée d’Orsay, racontée en une seule page. Les œuvres servent de miroir pour réfléchir à soi et au leadership&nbsp;: la posture d’abord, la réinvention ensuite.</p>
           <dl class="details">
@@ -453,7 +470,7 @@ h2 { font: 400 clamp(38px, 4.3vw, 62px)/1.04 var(--display); margin: 16px 0 22px
   var RAD = Math.PI / 180, TILT = -20 * RAD, SPEED = 0.15;
   var COS_T = Math.cos(TILT), SIN_T = Math.sin(TILT);
   // Les ecarts de latitude evitent que deux etiquettes visibles se chevauchent.
-  var points = [[38, 0], [-32, 40], [14, 80], [-40, 120], [32, 160], [-12, 200], [40, 240], [-34, 280], [10, 320]];
+  var points = [[38, 0], [-32, 36], [14, 72], [-40, 108], [32, 144], [-12, 180], [40, 216], [-34, 252], [10, 288], [-20, 324]];
   var ink = '18,16,13', brass = '117,97,47';
   var size = 0, R = 0, rot = 0.5, velocity = 0, target = null, hovering = false, dragging = false, focused = null, visible = true, last = 0, moved = false;
 
